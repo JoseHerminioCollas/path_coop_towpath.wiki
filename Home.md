@@ -13,3 +13,6 @@ https://earth.google.com/earth/d/1HU86m-0bFgfbfRvSHYhD__g_JvBX9YL7?usp=sharing
 sudo apt update && sudo apt install -y gdal-bin
 
 npx tsx src/convert-gpx-to-kml.ts
+
+npx tsc
+node dist/scripts/gpx-names-to-array.js /workspaces/path_coop_towpath/coop_towpath_wpt.gpx
